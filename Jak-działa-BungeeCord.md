@@ -15,5 +15,13 @@ Nazywamy tak pojedynczy serwer podłączony pod proxy BungeeCord. Zwykle w sieci
 Serwerów backendowych teoretycznie może być nieskończenie wiele i najczęściej tak naprawdę nie wiedzą one nawzajem o swoim istnieniu. Są to tak naprawdę zupełnie oddzielne serwery - z ich perspektywy użycie BungeeCorda nic praktycznie nie zmienia. To tylko Bungee wie do jakich dokładnie serwerów może przełączać graczy.
 <br><br>
 
+## 🔓 Zabezpiecznia
+A właściwie to ich brak. Jest to jedna z największych bolączek BungeeCorda - jako, że serwery nie wiedzą że są częścią sieci, to przyjmują połączenia normalnie od każdego. Niezależnie od tego czy ktoś wchodzi przez sieć czy nie.
+
+Jako, że zwykle każdy ma system logowania tylko na lobby, bo i tak każdy musi tam wejść - teoretycznie można zupełnie to obejść i tak po prostu wejść sobie na docelowy serwer, wystarczy znać jego IP i port.
+
+Zwykle rozwiązuje się to pozwalając jedynie na połączenia z tej samej maszyny, po czym stawia się Bungee i serwery backendowe na jednej maszynie. No oczywiście na takie coś to może sobie pozwolić właściciel dedyka - a nie ktoś, kto ma 2 serwery na voxelhost i Bungee zupełnie gdzie indziej. Ale spokojnie - jest na ten problem w miarę proste rozwiązanie, którym zajmiemy się później.
+<br><br>
+
 ## ❓ To co dalej?
 A no teraz musisz się jeszcze dowiedzieć [jak działa voxelhost](https://github.com/voxelhostpl/voxelbungee/wiki/Jak-dzia%C5%82a-voxelhost).
