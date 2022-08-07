@@ -27,4 +27,8 @@ Na koniec wystarczy z konsoli wpisać komendę `bungeeguard reload`, aby zaczyta
 <br><br>
 
 ## 🎉 Można grać
-I to wszystko! Twój serwer jest już gotowy do gry i odpowiednio zabezpieczony. Jeśli nie możesz wejść na serwer lub nie możesz przenieść się na jakiś serwer za pomocą komendy `/server` - upewnij się, czy masz ustawione wszystkie potrzebne opcje i pluginy. Jeśli wydaje ci się, że wszystko jest ok i nie masz już żadnych pomysłów - napisz do nas na [Discordzie](https://discord.gg/GXqxqy6swA), na pewno pomożemy!
+I to wszystko! Twój serwer jest już gotowy do gry i odpowiednio zabezpieczony.
+
+Jeśli nie możesz wejść na serwer lub nie możesz przenieść się na jakiś serwer za pomocą komendy `/server` - upewnij się, czy masz ustawione wszystkie potrzebne opcje i pluginy.
+
+Jeśli wydaje ci się, że wszystko jest ok i nie masz już żadnych pomysłów - napisz do nas na [Discordzie](https://discord.gg/GXqxqy6swA), na pewno pomożemy!
