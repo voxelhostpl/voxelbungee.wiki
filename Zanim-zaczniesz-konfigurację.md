@@ -25,5 +25,11 @@ Jeśli chcesz większej elastyczności - mały serwer VPS też byłby dobry pod 
 Niezależnie od tego gdzie masz swojego BungeeCorda - konfiguracja przebiega tak samo.
 <br><br>
 
+## ⚡️ Używasz przynajmniej Javy 11
+Niestety ponieważ musimy podmienić sposób porównywania serwerów w samym Bungee - potrzebujemy skorzystać z biblioteki, która pozwala nam na podmianę kodu już zbudowanych jarów. Ta biblioteka do wygodnego działania na serwerze minecraftowym - niestety wymaga Javy wyższej niż 8, a więc najlepiej 11 lub 17.
+
+Na szczęście najnowsze buildy Bungee wspierają wersje od 1.8 po najnowsze i jednocześnie działają bezproblemowo z najnowszą Javą. Upewnij się więc, że twój hosting pozwala na zmianę wersji Javy lub dostarcza ją w wersji 11 lub 17.
+<br><br>
+
 ## 🎉 Wszystko mam
 No dobra, to możemy przejść do [konfiguracji proxy](https://github.com/voxelhostpl/voxelbungee/wiki/Konfiguracja-proxy).
